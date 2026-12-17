@@ -1,3 +1,4 @@
+// Guard: midnight text is one non-blank line within 140 characters.
 // Your Pillow Texts You at Midnight — make.fun entry program.
 // Writes one short line to /output/entry.txt (or $OUTPUT_DIR/entry.txt
 // when set, which is handy for a local smoke test).
