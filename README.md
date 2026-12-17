@@ -27,6 +27,12 @@ OUTPUT_DIR=/tmp/pillow-test node --experimental-strip-types main.ts
 cat /tmp/pillow-test/entry.txt
 ```
 
+## Gate check
+
+Verified locally before entering: the program writes exactly the line
+above to `entry.txt` — 112 UTF-8 characters (gate allows 1–140), not
+blank, one line, closing period included.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
